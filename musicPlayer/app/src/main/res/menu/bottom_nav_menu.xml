@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item
+        android:id="@+id/navigation_songs"
+        android:icon="@drawable/list_music_icon"
+        android:title="@string/title_songs" />
+
+    <item
+        android:id="@+id/navigation_albums"
+        android:icon="@drawable/list_music_icon"
+        android:title="@string/title_albums" />
+
+    <item
+        android:id="@+id/navigation_artists"
+        android:icon="@drawable/list_music_icon"
+        android:title="@string/title_artists" />
+
+    <item
+        android:id="@+id/navigation_playlists"
+        android:icon="@drawable/list_music_icon"
+        android:title="@string/title_playlists" />
+
+</menu>

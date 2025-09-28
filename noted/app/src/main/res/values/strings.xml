@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">Simple ToDo</string>
+    <string name="add_new_note">Add new task</string>
+    <string name="enter_your_note_here">Enter task description...</string>
+    <!-- New string for the save button -->
+    <string name="save_task_button">Save Task</string>
+</resources>
